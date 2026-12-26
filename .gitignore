@@ -1,0 +1,14 @@
+Debug/
+Release/
+.metadata/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+*.su
+*.list
+*.launch
+Thumbs.db
+.DS_Store
