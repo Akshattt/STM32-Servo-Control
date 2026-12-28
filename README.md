@@ -8,12 +8,6 @@ This project demonstrates embedded actuator control using STM32 microcontrollers
 
 A 50 Hz PWM signal is generated using TIM4 Channel 1 to control the position of a micro servo motor.
 
-## Physical Hardware Implementation
-
-![STM32 Experimental Setup](media/edited/hardware_setup.png)
-
-*AI-enhanced illustration of the physical experimental setup.*
-
 ## Hardware Components
 
 | Component | Specification |
@@ -48,7 +42,7 @@ flowchart TD
 
 ## Hardware Wiring
 
-![STM32 Wiring](media/originals/wiring.webp)
+![STM32 Wiring](media/originals/wiring.png)
 
 | Servo Wire | Connection | Function |
 |---|---|---|
@@ -113,7 +107,7 @@ The actual shaft angles depend on the servo model and calibration.
 
 ## Oscilloscope Verification and Experimental Results
 
-![PWM Measurement](media/originals/pwm_waveform.webp)
+![PWM Measurement](media/originals/pwm_waveform.png)
 
 The PWM signal was verified using the FNIRSI 2D15P digital oscilloscope.
 
@@ -130,7 +124,7 @@ Further calibration is required to verify pulse-width accuracy, angular displace
 
 ## External Power Supply
 
-![DC Power Supply](media/originals/power_supply.webp)
+![DC Power Supply](media/originals/power_supply.png)
 
 The FNIRSI DPS-150P programmable DC power supply was used to provide an independent 4.8 V supply during the initial servo experiment.
 
@@ -181,10 +175,6 @@ flowchart TD
 ```
 
 This project forms part of the development of a physical autonomous mobile manipulator, focusing on embedded actuator control and hardware integration.
-
-## Image Documentation
-
-The enhanced workbench photograph is provided for illustrative presentation. Original photographs are used for experimental measurement documentation.
 
 ## Author
 
